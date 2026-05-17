@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/NevanaGear.Api/NevanaGear.Api.csproj" />
+    <Project Path="backend/NevanaGear.Application/NevanaGear.Application.csproj" />
+    <Project Path="backend/NevanaGear.Domain/NevanaGear.Domain.csproj" />
+    <Project Path="backend/NevanaGear.Infrastructure/NevanaGear.Infrastructure.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,40 @@
+# ─── .NET / Backend ───────────────────────────────────────────────
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.swp
+*.nupkg
+*.log
+appsettings.Local.json
+appsettings.*.local.json
+
+# ─── Frontend / Node ──────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# ─── Vite / Vue ───────────────────────────────────────────────────
+frontend/*.tsbuildinfo
+frontend/src/**/*.js
+frontend/src/**/*.js.map
+
+# ─── PWA ──────────────────────────────────────────────────────────
+frontend/dist/sw.js
+frontend/dist/workbox-*.js
+
+# ─── Editores & IDEs ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ─── OS ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Docker ───────────────────────────────────────────────────────
+docker-compose.override.yml
